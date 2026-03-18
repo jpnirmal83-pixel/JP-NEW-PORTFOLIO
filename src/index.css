@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-100 text-slate-50 antialiased;
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-xl border border-white/40 shadow-glass rounded-2xl;
+}
+
+.section-padding {
+  @apply px-4 sm:px-6 lg:px-10 xl:px-16 2xl:px-32;
+}
+
